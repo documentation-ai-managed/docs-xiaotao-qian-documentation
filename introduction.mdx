@@ -1,0 +1,112 @@
+---
+title: Welcome to Xiaotao Qian Documentation
+description: An overview of Xiaotao Qian's documentation platform, designed as a default space for organizing and managing project documentation with ease.
+---
+
+## Platform Overview
+
+Xiaotao Qian Documentation provides a centralized space for you to organize, manage, and share your project documentation. Build comprehensive guides with MDX support, interactive components, and seamless navigation. Customize layouts, embed code examples, and collaborate effortlessly.
+
+<Columns cols={3}>
+  <Card title="MDX Powered" icon="code" href="/docs/mdx-guide">
+    Write rich documentation using Markdown and JSX components for interactive experiences.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="/docs/versioning">
+    Track changes, maintain multiple versions, and roll back as needed.
+  </Card>
+  <Card title="Search & Navigation" icon="search" href="/docs/search">
+    Find content instantly with full-text search and intuitive sidebar navigation.
+  </Card>
+</Columns>
+
+## Key Benefits
+
+You gain speed and flexibility with these core advantages:
+
+<Tabs>
+  <Tab title="Developers" icon="code">
+    Embed executable code snippets and API examples directly in your docs.
+  </Tab>
+  <Tab title="Teams" icon="users">
+    Collaborate in real-time with version history and role-based access.
+  </Tab>
+  <Tab title="Managers" icon="bar-chart">
+    Generate analytics on doc usage and ensure compliance through audits.
+  </Tab>
+</Tabs>
+
+| Benefit | Description |
+|---------|-------------|
+| Customizable Themes | Apply brand colors like `#3B82F6` for a professional look. |
+| Responsive Design | Works seamlessly on desktop, tablet, and mobile devices. |
+| SEO Optimized | Built-in meta tags and sitemaps for better discoverability. |
+
+<Callout kind="tip">
+  Start small: Create your first page to experience the intuitive editor.
+</Callout>
+
+## Getting Oriented
+
+Follow these steps to set up and navigate your documentation space:
+
+<Steps>
+  <Step title="Create Your First Page" icon="file-plus">
+    Click the "New Page" button in the sidebar and choose a template.
+  </Step>
+  <Step title="Add Components" icon="puzzle">
+    Use the component palette to insert interactive elements like tabs or cards.
+
+    <CodeGroup tabs="JavaScript,Python">
+      ```javascript
+      // Embed a simple API call
+      const response = await fetch('https://api.example.com/docs');
+      console.log(await response.json());
+      ```
+      ```python
+      # Query documentation endpoint
+      import requests
+      response = requests.get('https://api.example.com/docs')
+      print(response.json())
+      ```
+    </CodeGroup>
+  </Step>
+  <Step title="Publish & Share" icon="share-2">
+    Preview changes, then publish. Share via public links or embed codes.
+  </Step>
+</Steps>
+
+<ExpandableGroup>
+  <Expandable title="Common Questions" default-open="true">
+    ## How do I customize the theme?
+
+    Edit your site config to set primary colors:
+
+    ```javascript
+    // config.js
+    export default {
+      theme: {
+        colors: {
+          primary: '#3B82F6'
+        }
+      }
+    };
+    ```
+
+    ## Can I import external docs?
+
+    Yes, sync Markdown files from GitHub repos automatically.
+  </Expandable>
+  <Expandable title="Advanced Features">
+    Explore API integrations for dynamic content and webhooks for notifications.
+  </Expandable>
+</ExpandableGroup>
+
+```mermaid
+graph TD
+    A[Start Project] --> B[Create Page]
+    B --> C[Add Components]
+    C --> D[Publish]
+    D --> E[Share & Collaborate]
+```
+
+This platform scales with your projects, from single guides to enterprise knowledge bases. Dive in and build your documentation today.

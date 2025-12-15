@@ -1,0 +1,120 @@
+---
+title: Organizing Your Documentation
+description: Learn how to structure and manage your project documentation effectively within the platform.
+---
+
+## Overview
+
+Organize your Xiaotao Qian Documentation space to keep content accessible and scalable. Use folders to create hierarchies, tags for quick searches, and export/import features to manage backups. This approach ensures your project docs stay maintainable as your documentation grows.
+
+<Columns cols={3}>
+  <Card title="Folder Hierarchy" icon="folder" href="#">
+    Build nested structures for complex projects.
+  </Card>
+  <Card title="Tagging System" icon="tag" href="#">
+    Add metadata for powerful searches.
+  </Card>
+  <Card title="Export/Import" icon="upload" href="#">
+    Backup and migrate your content easily.
+  </Card>
+</Columns>
+
+## Folder and Page Hierarchy
+
+Create a logical structure using folders and pages. Start with top-level folders like `guides/`, `api/`, and `changelog/`. Nest pages inside for better navigation.
+
+<Steps>
+  <Step title="Create a Folder" icon="folder-plus">
+    In the sidebar, click the `+` icon next to your space root. Enter a name like `api-reference` and select "Folder".
+  </Step>
+  <Step title="Add Pages" icon="file-plus">
+    Right-click the folder and select "New Page". Name it `endpoints.mdx` and add frontmatter.
+  </Step>
+  <Step title="Reorder Content" icon="move">
+    Drag pages or folders to rearrange. Use indentation for nesting.
+  </Step>
+</Steps>
+
+```mermaid
+graph TD
+    A[Docs Root] --> B[Guides]
+    A --> C[API]
+    A --> D[Changelog]
+    B --> E[Quickstart]
+    B --> F[Advanced]
+    C --> G[Users]
+    C --> H[Auth]
+```
+
+<Callout kind="tip">
+  Limit nesting to three levels to avoid deep navigation paths.
+</Callout>
+
+## Tagging and Search
+
+Tags help you categorize and find content quickly. Apply tags like `feature`, `bugfix`, or custom ones such as `v2.0`.
+
+<Tabs>
+  <Tab title="Adding Tags" icon="tag">
+    Edit a page's frontmatter and add a `tags` array:
+
+    ```yaml
+    ---
+    title: API Endpoints
+    tags: ["api", "v2.0", "feature"]
+    ---
+    ```
+  </Tab>
+  <Tab title="Searching" icon="search">
+    Use the global search bar. Filter by tag:
+
+    ```
+    tag:api
+    ```
+
+    Combine filters:
+
+    ```
+    tag:feature v2.0
+    ```
+  </Tab>
+</Tabs>
+
+<CodeGroup tabs="YAML,JSON">
+```yaml
+tags:
+  - api
+  - beta
+```
+```json
+{
+  "tags": ["api", "beta"]
+}
+```
+</CodeGroup>
+
+## Export and Import Options
+
+Export your documentation for backups or migration. Import MDX files to populate new spaces.
+
+<Expandable title="Export Process" default-open="true">
+  1. Select your space root.
+  2. Click "Export" > "MDX Bundle".
+  3. Download the ZIP containing all files and frontmatter.
+
+  <Callout kind="alert">
+    Exports include all nested content but exclude unpublished drafts.
+  </Callout>
+</Expandable>
+
+<Expandable title="Import Process">
+  Prepare a ZIP with MDX files matching your hierarchy. Upload via "Import" in space settings. The platform recreates folders automatically.
+</Expandable>
+
+| Action     | Format | Use Case                  |
+|------------|--------|---------------------------|
+| Export     | ZIP    | Backups, team sharing     |
+| Import     | ZIP    | Migration, bulk upload    |
+| Single Page| MDX    | Quick additions           |
+
+This structure scales with your project. Regularly review and refactor to maintain clarity.

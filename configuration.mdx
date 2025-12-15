@@ -1,0 +1,153 @@
+---
+title: Customization and Settings
+description: Customize your documentation space to fit your project's needs, including branding and permissions.
+---
+
+## Overview
+
+Tailor your Xiaotao Qian Documentation space to match your project's identity. Adjust branding elements like colors, manage user permissions for collaboration, and configure advanced settings for optimal performance. Start with simple changes in your configuration file to see immediate results.
+
+<Columns cols={3}>
+  <Card title="Branding" icon="palette" href="#branding">
+    Set colors and logos to reflect your brand.
+  </Card>
+  <Card title="Permissions" icon="users" href="#permissions">
+    Control who can view and edit content.
+  </Card>
+  <Card title="Advanced" icon="settings" href="#advanced">
+    Fine-tune features and integrations.
+  </Card>
+</Columns>
+
+## Branding
+
+Customize the visual appearance using your brand color `#3B82F6`. Update the configuration file to apply primary, secondary, and accent colors across the documentation site.
+
+<Callout kind="tip">
+  Save changes and rebuild your site to preview branding updates instantly.
+</Callout>
+
+<Steps>
+  <Step title="Edit Config" icon="edit-3">
+    Open your `config.json` file.
+  </Step>
+  <Step title="Set Colors" icon="palette">
+    Add your brand colors.
+  </Step>
+  <Step title="Apply Changes" icon="refresh-cw">
+    Restart the development server.
+  </Step>
+</Steps>
+
+<CodeGroup tabs="JSON,YAML">
+```json
+{
+  "theme": {
+    "primary": "#3B82F6",
+    "secondary": "#1D4ED8",
+    "accent": "#60A5FA"
+  },
+  "logo": "https://your-domain.com/logo.svg"
+}
+```
+
+```yaml
+theme:
+  primary: "#3B82F6"
+  secondary: "#1D4ED8"
+  accent: "#60A5FA"
+logo: "https://your-domain.com/logo.svg"
+```
+</CodeGroup>
+
+## User Permissions
+
+Define roles to secure your documentation. Assign viewer, editor, or admin access based on user emails or groups.
+
+| Role     | View | Edit | Admin |
+|----------|------|------|-------|
+| Viewer   | ✅   | ❌   | ❌    |
+| Editor   | ✅   | ✅   | ❌    |
+| Admin    | ✅   | ✅   | ✅    |
+
+<Tabs>
+  <Tab title="Add Viewer" icon="eye">
+    Grant read-only access.
+    
+    ```json
+    {
+      "permissions": {
+        "viewers": ["user@example.com"]
+      }
+    }
+    ```
+  </Tab>
+  <Tab title="Add Editor" icon="edit">
+    Allow content edits.
+    
+    ```json
+    {
+      "permissions": {
+        "editors": ["team@xiaotaoqian.com"]
+      }
+    }
+    ```
+  </Tab>
+</Tabs>
+
+<Callout kind="alert">
+  Review permissions regularly to prevent unauthorized access.
+</Callout>
+
+## Advanced Settings
+
+Access powerful options like custom domains, analytics, and SEO configurations.
+
+<Expandable title="Custom Domain Setup" default-open="false">
+
+Configure a custom domain for your documentation.
+
+```javascript
+// In your config
+domain: "docs.xiaotaoqian.com",
+ssl: true
+```
+
+Verify DNS records point to your hosting provider.
+</Expandable>
+
+<Expandable title="Analytics Integration">
+
+Enable Google Analytics or similar tools.
+
+<CodeGroup tabs="Google Analytics,Custom">
+```javascript
+analytics: {
+  provider: "google",
+  trackingId: "YOUR_TRACKING_ID"
+}
+```
+
+```javascript
+analytics: {
+  provider: "custom",
+  endpoint: "https://your-analytics.com/track"
+}
+```
+</CodeGroup>
+
+</Expandable>
+
+For SEO, set meta tags in the root configuration:
+
+```json
+{
+  "seo": {
+    "title": "Xiaotao Qian Documentation",
+    "description": "Project docs powered by Xiaotao Qian.",
+    "keywords": ["docs", "xiaotao", "qian"]
+  }
+}
+```
+
+These settings ensure your documentation scales with your project while maintaining security and performance. Test all changes in a staging environment before production deployment.

@@ -1,0 +1,122 @@
+---
+title: Quickstart Guide
+description: Get started quickly with setting up your first documentation project in Xiaotao Qian's space.
+---
+
+## Get Started in Minutes
+
+Set up your first documentation project in Xiaotao Qian Documentation in under 5 minutes. This guide walks you through account creation, project initialization, and basic navigation. Follow these steps to organize your project docs efficiently.
+
+<Columns cols={3}>
+  <Card title="Create Account" icon="user-plus" href="#create-account">
+    Sign up and verify in seconds.
+  </Card>
+  <Card title="Set Up Project" icon="folder-plus" href="#setup-project">
+    Initialize your first space.
+  </Card>
+  <Card title="Navigate Dashboard" icon="layout-dashboard" href="#navigate">
+    Explore key features.
+  </Card>
+</Columns>
+
+## Create Your Account
+
+Begin by creating a free account to access your documentation space.
+
+<Steps>
+  <Step title="Visit the Site" icon="globe">
+    Go to the [Xiaotao Qian Documentation homepage](https://xiaotaoqian.com/docs) and click **Sign Up**.
+  </Step>
+  <Step title="Enter Details" icon="edit-3">
+    Provide your email, create a strong password, and complete the CAPTCHA.
+  </Step>
+  <Step title="Verify Email" icon="mail">
+    Check your inbox for a verification link and click it to activate your account.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Use a business email for team collaboration features.
+</Callout>
+
+## Set Up Your Initial Project
+
+Create your first documentation project directly from the dashboard.
+
+<Tabs>
+  <Tab title="Web Interface" icon="browser">
+    <Steps>
+      <Step title="New Project" icon="plus">
+        Click **New Project** and name it `my-first-docs`.
+      </Step>
+      <Step title="Add Page" icon="file-plus">
+        Select **Add MDX Page** and enter a title like "Introduction".
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="CLI Tool" icon="terminal">
+    Install the CLI for local development.
+
+    <CodeGroup tabs="npm,yarn">
+```bash
+npm install -g @xiaotaoqian/docs-cli
+```
+```bash
+yarn global add @xiaotaoqian/docs-cli
+```
+    </CodeGroup>
+
+    Initialize your project:
+
+````bash
+xiaotaoqian-docs init my-first-docs
+cd my-first-docs
+npm start
+````
+
+    This scaffolds a basic structure with frontmatter and sample pages.
+  </Tab>
+</Tabs>
+
+## Basic Navigation
+
+Master the dashboard to manage your docs effectively.
+
+```mermaid
+graph TD
+    A[Dashboard] --> B[Projects]
+    A --> C[Pages]
+    A --> D[Settings]
+    B --> E[New Project]
+    C --> F[Edit MDX]
+    D --> G[Team Access]
+```
+
+| Section | Purpose | Key Actions |
+|---------|---------|-------------|
+| Projects | Manage spaces | Create, archive, delete |
+| Pages | Edit content | Add MDX, preview changes |
+| Settings | Configure | Themes, permissions, export |
+
+<Expandable title="Advanced Navigation Tips" default-open="false">
+
+- Use the search bar to find pages quickly.
+- Pin frequently used projects to the top.
+- Export to PDF or GitHub for backups.
+
+</Expandable>
+
+## Next Steps
+
+<Columns cols={2}>
+  <Card title="Customize Themes" icon="palette" href="/docs/themes">
+    Apply brand colors like `#3B82F6`.
+  </Card>
+  <Card title="Add Components" icon="puzzle" href="/docs/components">
+    Enhance pages with Steps and Cards.
+  </Card>
+</Columns>
+
+<Callout kind="success">
+  Congratulations! Your first project is live. Share the link with your team.
+</Callout>

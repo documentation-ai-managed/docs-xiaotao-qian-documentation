@@ -1,0 +1,116 @@
+---
+title: Core Features
+description: Explore the essential features of the platform for creating, editing, and collaborating on documentation.
+---
+
+## Overview
+
+Xiaotao Qian Documentation provides powerful tools to streamline your documentation workflow. You create, edit, and manage docs efficiently with real-time collaboration and built-in version control. These core features help teams maintain high-quality, up-to-date documentation without complexity.
+
+<Columns cols={3}>
+  <Card title="Document Creation" icon="file-text" href="#document-creation">
+    Build new docs from templates or start blank. Rich editor supports Markdown and MDX.
+  </Card>
+  <Card title="Collaboration" icon="users" href="#collaboration">
+    Invite team members, comment, and resolve changes in real time.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="#version-control">
+    Track changes, revert commits, and branch for experiments.
+  </Card>
+</Columns>
+
+## Document Creation and Editing
+
+Start building your documentation quickly. You access the editor from the dashboard and choose templates for APIs, guides, or changelogs.
+
+<Steps>
+  <Step title="Create New Document" icon="plus">
+    Click the `New Doc` button. Select a template or blank page.
+  </Step>
+  <Step title="Edit Content" icon="edit-3">
+    Use the WYSIWYG editor or switch to Markdown mode. Add components like `<Callout>` or `<Steps>`.
+  </Step>
+  <Step title="Preview and Publish" icon="eye">
+    Preview changes live. Publish to make live or save as draft.
+  </Step>
+</Steps>
+
+Enhance your docs with code examples.
+
+<CodeGroup tabs="Markdown,MDX">
+  ```markdown
+  ## Heading
+
+  - List item
+  - Another item
+  ```
+  ```jsx
+  ## Heading
+
+  <Callout kind="info">
+    This is a callout.
+  </Callout>
+
+  - List item
+  ```
+</CodeGroup>
+
+<Callout kind="tip">
+  Use `{frontmatter}` at the top of MDX files for metadata like `title` and `description`.
+</Callout>
+
+## Collaboration Tools
+
+Invite teammates to co-edit docs. You share links with edit or view permissions.
+
+<Tabs>
+  <Tab title="Real-time Editing" icon="edit">
+    Multiple users edit simultaneously. Changes appear instantly with user cursors.
+  </Tab>
+  <Tab title="Comments" icon="message-circle">
+    Add inline comments on specific text. Resolve threads as you address feedback.
+
+    ```markdown
+    This needs more details on `{API_KEY}` setup.[comment]
+    ```
+  </Tab>
+  <Tab title="Permissions" icon="shield">
+    Set roles: Admin (full access), Editor (no publish), Viewer (read-only).
+  </Tab>
+</Tabs>
+
+## Version Control Basics
+
+Maintain history automatically. Every edit creates a commit you review or revert.
+
+<Expandable title="How Version Control Works" default-open="true">
+  Changes save as commits with messages. View diff, restore previous versions, or create branches.
+
+  ```mermaid
+  graph LR
+      A[Draft] --> B[Commit]
+      B --> C[Publish]
+      C --> D[Next Edit]
+      D --> B
+  ```
+</Expandable>
+
+Integrate with Git for advanced workflows.
+
+<CodeGroup tabs="Git Push,Git Pull">
+  ```bash
+  git add docs/features.mdx
+  git commit -m "Update features page"
+  git push origin main
+  ```
+  ```bash
+  git pull origin main
+  git checkout -b feature/new-section
+  ```
+</CodeGroup>
+
+<Callout kind="success">
+  Branches isolate changes. Merge via pull requests for team review.
+</Callout>
+
+These features ensure your Xiaotao Qian Documentation stays organized and collaborative. Explore templates in the dashboard to get started.

@@ -1,0 +1,122 @@
+---
+title: Changelog
+description: Track the latest updates and improvements to Xiaotao Qian's documentation platform.
+---
+
+## Overview
+
+Stay informed about the latest releases in Xiaotao Qian's documentation platform. You find detailed changelogs for each version here, grouped by release date. Each entry highlights new features, improvements, bug fixes, and breaking changes.
+
+<Callout kind="info">
+  Enable GitHub notifications on the repository to receive instant updates on new releases.
+</Callout>
+
+## Quick Access to Releases
+
+<Columns cols={3}>
+  <Card title="v2.1.0" icon="zap" href="#v210">
+    Latest release with enhanced MDX components and performance boosts.
+  </Card>
+  <Card title="v2.0.0" icon="rocket" href="#v200">
+    Major update introducing multi-language support and new visual components.
+  </Card>
+  <Card title="v1.5.0" icon="package" href="#v150">
+    Stability improvements and API refinements.
+  </Card>
+</Columns>
+
+## v2.1.0 (2024-10-15)
+
+<Update label="2024-10-15" description="v2.1.0" tags={["feature", "bugfix", "improvement"]}>
+
+## New Features
+
+- Added `<Tabs>` component support for platform-specific documentation.
+- Introduced `<CodeGroup>` with automatic language detection.
+
+## Improvements
+
+- Optimized Mermaid diagram rendering for faster load times.
+- Enhanced accessibility with better ARIA labels on all interactive components.
+
+## Bug Fixes
+
+- Fixed parsing errors in nested code blocks using four backticks.
+- Resolved special character escaping issues with `{` and `<` in prose.
+
+</Update>
+
+## v2.0.0 (2024-09-20)
+
+<Update label="2024-09-20" description="v2.0.0" tags={["feature", "breaking"]}>
+
+## New Features
+
+- Full support for `<Steps>` and `<Columns>` layouts in documentation pages.
+- Integrated `<ParamField>` and `<ResponseField>` for API reference docs.
+
+## Breaking Changes
+
+- Updated frontmatter parsing to require strict no-blank-line format.
+- Removed legacy `<Mermaid>` component; use code blocks only.
+
+## Improvements
+
+- Added brand color customization (`#3B82F6` default).
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  // Example: New Steps component usage
+  <Steps>
+    <Step title="Install">npm install xiaotao-docs</Step>
+  </Steps>
+  ```
+  ```python
+  # Example: API param field
+  <ParamField path="userId" param-type="string" required="true">
+    Your user identifier.
+  </ParamField>
+  ```
+</CodeGroup>
+
+</Update>
+
+## v1.5.0 (2024-08-10)
+
+<Update label="2024-08-10" description="v1.5.0" tags={["bugfix", "improvement"]}>
+
+## Improvements
+
+- Streamlined component attribute syntax with double-quote enforcement.
+- Added validation for 5-8 diverse components per documentation page.
+
+## Bug Fixes
+
+- Corrected heading hierarchy enforcement (always start with H2).
+- Fixed JSX parsing for arrays like `tags={["feature", "bugfix"]}`.
+
+</Update>
+
+## Stay Updated
+
+Follow these steps to keep your documentation aligned with the latest changes.
+
+<Steps>
+  <Step title="Subscribe" icon="bell">
+    Watch the GitHub repository for release notifications.
+  </Step>
+  <Step title="Review Changelog" icon="book-open">
+    Check this page before upgrading your setup.
+  </Step>
+  <Step title="Test Changes" icon="play">
+    Use the new components in a staging environment.
+  </Step>
+</Steps>
+
+<Expandable title="Full Version History" default-open="false">
+  View older releases in the [GitHub releases page](https://github.com/xiaotaoqian/docs/releases).
+</Expandable>
+
+<Callout kind="tip">
+  Contribute your own changes by forking the repo and submitting a pull request with an `<Update>` entry.
+</Callout>
